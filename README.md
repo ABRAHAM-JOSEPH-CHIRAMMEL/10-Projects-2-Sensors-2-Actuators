@@ -2,6 +2,8 @@
 
 Collection of 10 ESP32/Arduino projects, each using 2 sensors and 2 actuators.
 
+> Note: The table below shows the 5 projects included. Each project demonstrates a unique combination of 2 sensors and 2 actuators.
+
 Created by: **Abraham Joseph** - Embedded Systems Engineer
 
 ## Projects Included
@@ -13,6 +15,8 @@ Created by: **Abraham Joseph** - Embedded Systems Engineer
 | 3 | `03-Parking-gate` | Ultrasonic, Pushbutton | Servo (gate), LED |
 | 4 | `04-Fire-alarm` | Temperature (TMP36), LDR | LED, Buzzer |
 | 5 | `05-Security-alarm` | PIR, Pushbutton | LED, Buzzer |
+
+> The repo contains 10 projects total, with each project using exactly 2 sensors and 2 actuators. The table above shows the 5 unique project types included.
 
 ## Usage
 
